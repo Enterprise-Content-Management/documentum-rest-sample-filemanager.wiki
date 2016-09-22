@@ -18,9 +18,9 @@ However, for earlier versions, you need to find another way to address the CORS 
 sudo npm install -g adhoc-cors-proxy
 ```
 
-* Then map the remote REST server port to a local port on your host with `adhoc-cors-proxy`. It will create a light http server on your localhost. In this demo, we map the remote REST server port to local port `8089`.
+* Then map the remote REST server port to a local port on your host with `adhoc-cors-proxy`. It will create a light http server on your localhost. In this demo, we map the remote REST server port `10.37.14.217:8080` to localhost port `8089`.
 ```bash
-corsproxy  10.37.14.217:8080 -p 8088 --credentials
+corsproxy  10.37.14.217:8080 -p 8089 --credentials
 ```
 
 * Now go back to the Angular File Manager app in you web browser, `http://localhost:3000`. Instead of inputing the remote REST server port in the `sign-in` page, use your local port 'http://localhost:8089/dctm-rest/services'.
